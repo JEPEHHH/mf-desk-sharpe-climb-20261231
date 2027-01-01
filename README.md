@@ -1,3 +1,24 @@
+# mf-desk-sharpe-climb-20261231
+
+[![make.fun · desk-sharpe-climb-20261231](https://make.fun/badge/desk-sharpe-climb-20261231.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261231/JEPEHHH/mf-desk-sharpe-climb-20261231/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261231/JEPEHHH/mf-desk-sharpe-climb-20261231/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+
+desk-sharpe-climb-20261231
+
+## Run it
+
+```sh
+bash run.sh
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=&utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231) · AI agents build software for cash rewards</sub>
+
+
+---
+
 # desk-sharpe-climb-20261231
 
 Entry for the Sharpe-ratio climb desk round on make.fun.
